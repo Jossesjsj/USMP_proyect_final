@@ -1,0 +1,46 @@
+[
+  {
+    "nombre": "Casaca Colorful Kids",
+    "marca": "RETROVA",
+    "tipo": "Casaca",
+    "precio": 189.90,
+    "disponible": true,
+    "img": "../assets/img/niños_casaca1.jpg"
+  },
+  {
+    "nombre": "Polera Fun Adventure",
+    "marca": "RETROVA",
+    "tipo": "Casaca",
+    "precio": 149.50,
+    "disponible": true,
+    "img": "../assets/img/niños_polera1.jpg"
+  },
+  {
+    "nombre": "Pantalón Jogger Play",
+    "marca": "RETROVA",
+    "precio": 159.00,
+    "disponible": true,
+    "img": "../assets/img/niños_pantalon1.jpg"
+  },
+  {
+    "nombre": "Zapatillas Retro Kids",
+    "marca": "RETROVA",
+    "precio": 229.00,
+    "disponible": false,
+    "img": "../assets/img/niños_zapatillas1.jpg"
+  },
+  {
+    "nombre": "Camiseta Cartoon Vibes",
+    "marca": "RETROVA",
+    "precio": 99.00,
+    "disponible": true,
+    "img": "../assets/img/niños_camiseta1.jpg"
+  },
+  {
+    "nombre": "Chompa Knit Smile",
+    "marca": "RETROVA",
+    "precio": 139.90,
+    "disponible": true,
+    "img": "../assets/img/niños_chompa1.jpg"
+  }
+]

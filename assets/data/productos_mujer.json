@@ -1,0 +1,30 @@
+[
+  {
+    "nombre": "Chaqueta Eco Mujer",
+    "marca": "The North Face",
+    "precio": 389.90,
+    "disponible": true,
+    "img": "../assets/img/mujer1.jpg"
+  },
+  {
+    "nombre": "Casaca Impermeable Rosa",
+    "marca": "Columbia",
+    "precio": 459.90,
+    "disponible": true,
+    "img": "../assets/img/mujer2.jpg"
+  },
+  {
+    "nombre": "Parka Urbana Mujer",
+    "marca": "Adidas",
+    "precio": 299.90,
+    "disponible": false,
+    "img": "../assets/img/mujer3.jpg"
+  },
+  {
+    "nombre": "Polera Casual Beige",
+    "marca": "H&M",
+    "precio": 189.90,
+    "disponible": true,
+    "img": "../assets/img/mujer4.jpg"
+  }
+]

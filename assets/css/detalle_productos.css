@@ -1,0 +1,72 @@
+/* === DETALLE DEL PRODUCTO === */
+.detalle-producto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.detalle-producto img {
+  width: 450px;
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.detalle-info {
+  max-width: 500px;
+  flex: 1;
+}
+
+.detalle-info h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.detalle-info .marca {
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.detalle-info .precio {
+  font-size: 1.6rem;
+  color: #e63946;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.detalle-info .descripcion {
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.detalle-info button {
+  background-color: #000;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.detalle-info button:hover {
+  background-color: #333;
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .detalle-producto {
+    flex-direction: column;
+    align-items: center;
+  }
+  .detalle-info {
+    text-align: center;
+  }
+}

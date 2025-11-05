@@ -1,0 +1,34 @@
+[
+  {
+    "nombre": "1990 Vintage Honda Leather Moto Jacket",
+    "marca": "Adidas",
+    "tipo": "Jacket",
+    "precio": 389.90,
+    "disponible": false,
+    "img": "../assets/img/Honda_leather.png"
+  },
+  {
+    "nombre": "1990 Hardwood Classic by Carl Banks NBA 76ers Leather Varsity Jacket",
+    "marca": "Chase Authentics",
+    "tipo": "Jacket",
+    "precio": 599.90,
+    "disponible": true,
+    "img": "../assets/img/Hardwood_Classic.png"
+  },
+  {
+    "nombre": "Pantalón Jogger Play",
+    "marca": "Chase Authentics",
+    "tipo": "Jacket",
+    "precio": 239.90,
+    "disponible": true,
+    "img": "../assets/img/Jeff_Hamilton.png"
+  },
+  {
+    "nombre": "Pantalón Jogger Play",
+    "marca": "HYM",
+    "tipo": "Polera",
+    "precio": 159.90,
+    "disponible": true,
+    "img": "../assets/img/Baldwin_Wallace.png"
+  }
+]

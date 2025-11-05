@@ -1,0 +1,34 @@
+[
+  {
+    "nombre": "Chaqueta Urban Neo",
+    "marca": "The North Face",
+    "precio": 429.90,
+    "disponible": true,
+    "nuevo": true,
+    "img": "../assets/img/novedad1.jpg"
+  },
+  {
+    "nombre": "Polera Oversized 2025",
+    "marca": "Adidas",
+    "precio": 199.90,
+    "disponible": true,
+    "nuevo": true,
+    "img": "../assets/img/novedad2.jpg"
+  },
+  {
+    "nombre": "Pantalón Cargo Beige",
+    "marca": "H&M",
+    "precio": 239.90,
+    "disponible": true,
+    "nuevo": false,
+    "img": "../assets/img/novedad3.jpg"
+  },
+  {
+    "nombre": "Casaca Ligera Softshell",
+    "marca": "Columbia",
+    "precio": 359.90,
+    "disponible": false,
+    "nuevo": true,
+    "img": "../assets/img/novedad4.jpg"
+  }
+]
